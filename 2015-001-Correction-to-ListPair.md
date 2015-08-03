@@ -1,5 +1,11 @@
 ## Proposal 2015-001
-### Correction to ListPair module
+### Correction to the ListPair module
+
+**Author:** John Reppy<br/>
+**Last revised:** August 3, 2015<br/>
+**Status:** proposed<br/>
+
+***
 
 There is a problem with the way that the current Basis Library specification describes
 some of the `ListPair` operations with respect to the precedence of the
@@ -22,3 +28,9 @@ exception.
 
 I propose that the Basis Library Specification be amended by adding the qualification
 "_assuming that 'f' is pure and terminates_" to the statements of equivalence.
+
+***
+
+### History
+
+* [2015-08-03] Proposed
