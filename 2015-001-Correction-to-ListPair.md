@@ -34,3 +34,7 @@ I propose that the Basis Library Specification be amended by adding the qualific
 ### History
 
 * [2015-08-03] Proposed
+
+***
+
+## Feedback
