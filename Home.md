@@ -4,4 +4,6 @@ for changes to the [SML Basis Library Specification](http://sml-family.org/Basis
 
 ## Pending proposals
 
+[[2015-001 Correction to ListPair]]
+
 ## Approved proposals
