@@ -9,7 +9,7 @@
 
 This proposal includes the addition of additional operations on the various sequence types provided by the SML Basis Library.
 They cover common cases that were omitted in the original version of the Basis Library.
-We put each module on its own page, but the collection of pages is meant to stand as a single proposal of changes.
+We put each module on its own page, but the collection of pages is meant to be considered as a single proposal.
 
 * [[ structure Option : OPTION |2015-003 Option]]
 * [[ structure List : LIST |2015-003 List]]
