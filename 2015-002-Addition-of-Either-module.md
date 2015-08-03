@@ -1,0 +1,83 @@
+## Proposal 2015-002
+### Addition of `Either` module
+
+**Author:** John Reppy<br/>
+**Last revised:** August 3, 2015<br/>
+**Status:** proposed<br/>
+
+***
+
+#### Synopsis
+```sml
+  signature EITHER =
+    sig
+
+      datatype ('left, 'right) either = INL of 'left | INR of 'right
+
+      val isLeft  : ('left, 'right) sum -> bool
+      val isRight : ('left, 'right) sum -> bool
+
+      val asLeft  : ('left, 'right) sum -> 'left option
+      val asRight : ('left, 'right) sum -> 'right option
+
+      val map : ('ldom -> 'lrng) * ('rdom -> 'rrng)
+		-> ('ldom, 'rdom) sum
+		  -> ('lrng, 'rrng) sum
+      val app : ('left -> unit) * ('right -> unit)
+		-> ('left, 'right) sum
+		  -> unit
+
+      val partition : (('left, 'right) sum) list -> ('left list * 'right list)
+
+    end
+
+  structure Either : EITHER
+```
+
+#### Description
+
+* `datatype ('left, 'right) sum = INL of 'left | INR of 'right`<br/>
+defines a generic union type.  We say that a value `INL(x)` is a _left_ value
+with `x` as its contents.   Likewise, `INR(x)` is a _right_ value.
+
+* `isLeft sm`<br/>
+returns true if `sm` is a left value.
+
+* `isRight sm`<br/>
+returns true if `sm` is a right value.
+
+* `asLeft sm`<br/>
+returns `SOME(x)` if `sm` is a left value with contents `x`, otherwise it returns `NONE`.
+
+* `asRight sm`<br/>
+returns `SOME(x)` if `sm` is a right value with contents `x`, otherwise it returns `NONE`.
+
+* `map (fl, fr) sm`<br/>
+maps `fl` over the contents of left values and +fr+ over the contents of right values.
+
+* `app (fl, fr) sm`<br/>
+applies `fl` to the contents of left values and `fr` to the contents of right values.
+
+* `partition sms`<br/>
+partitions the list of sum values into a list of left values and a list of right values.
+
+#### Discussion
+
+There are a number of possible names for this type and its constructors.  We have selected
+`either` for the type name (as opposed to `sum`), since that matches the name in Haskell.
+On the other hand, we use the shorter constructor names `INL` and `INR` (instead of `Left`
+and `Right`), because we believe that it will make patterns easier to read.
+
+As with the `list` and `option` datatypes, it may also be useful to promote the `either`
+datatype to the pervasive environment, but we should allow experience to inform
+that decision.
+
+***
+
+### History
+
+* [2015-08-03] Proposed
+
+***
+
+## Feedback
