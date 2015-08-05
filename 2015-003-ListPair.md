@@ -58,13 +58,13 @@ and the evaluation of `f` terminates normally, then the `UnequalLengths` excepti
 
 * `mapPartial f (l1, l2)`
 <br/>
-maps the function `f` over the the list of pairs of elements generated from left to right
-from the lists `l1` and `l2`, and returns a list of results for those arguments on which
-`f` return some result.  If the lists have unequal length, then the excess elements from
-the longer list are ignored. It is equivalent to the expression
-```sml
+   maps the function `f` over the the list of pairs of elements generated from left to right
+   from the lists `l1` and `l2`, and returns a list of results for those arguments on which
+   `f` return some result.  If the lists have unequal length, then the excess elements from
+   the longer list are ignored. It is equivalent to the expression
+   ```sml
   ((List.map valOf) o (List.filter isSome) o (map f)) (l1, l2)
-```
+   ```
 
 * `mapPartialEq f (l1, l2)`
 <br/>
