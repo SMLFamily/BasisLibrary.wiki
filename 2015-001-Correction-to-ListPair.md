@@ -13,13 +13,13 @@ some of the `ListPair` operations with respect to the precedence of the
 For example, consider the expression
 
 ```sml
-    ListPair.appEq (fn _ => raise Fail "fail") ([], [1])
+    ListPair.appEq (fn _ => raise Fail "fail") ([1], [1, 2])
 ```
 
 The Basis Library specification states that it is equivalent to
 
 ```sml
-   List.app (fn _ => raise Fail "fail") (ListPair.zipEq ([], [1])
+   List.app (fn _ => raise Fail "fail") (ListPair.zipEq ([1], [1, 2])
 ```
 
 but a direct (and efficient) implementation of `ListPair.app` will raise the `Fail`
