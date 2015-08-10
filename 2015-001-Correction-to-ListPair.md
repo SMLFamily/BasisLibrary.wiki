@@ -4,6 +4,7 @@
 **Author:** John Reppy<br/>
 **Last revised:** August 3, 2015<br/>
 **Status:** proposed<br/>
+**Discussion:** [issue #1](https://github.com/SMLFamily/BasisLibrary/issues/1)<br/>
 
 ***
 
@@ -36,5 +37,3 @@ I propose that the Basis Library Specification be amended by adding the qualific
 * [2015-08-03] Proposed
 
 ***
-
-## Feedback
