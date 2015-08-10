@@ -4,6 +4,7 @@
 **Author:** John Reppy<br/>
 **Last revised:** August 3, 2015<br/>
 **Status:** proposed<br/>
+**Discussion:** [issue #3](https://github.com/SMLFamily/BasisLibrary/issues/3)<br/>
 
 ***
 
@@ -27,7 +28,3 @@ We put each module on its own page, but the collection of pages is meant to be c
 * [2015-08-03] Proposed
 
 ***
-
-## Feedback
-
-General feedback on this proposal should be added here.  Feedback on specific modules should be added to the appropriate page.
