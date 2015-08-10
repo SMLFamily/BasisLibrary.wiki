@@ -6,10 +6,13 @@ suites, and the github issue tracker to organize the individual proposals.
 
 ## Pending proposals
 
-* **[[2015-001 Correction to ListPair]]**
+* **[[2015-001 Correction to ListPair]]** <br/>
+  [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/1)
 * **[[2015-002 Addition of Either module]]** <br/>
-  [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2015/002)
+  [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2015/002) <br/>
+  [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/2)
 * **[[2015-003 Additional operations on sequences]]** <br/>
-  [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2015/003)
+  [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2015/003) <br/>
+  [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/3)
 
 ## Approved proposals
