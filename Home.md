@@ -1,11 +1,15 @@
 # The Standard ML Basis Library Wiki
-The purpose of this wiki is to provide a home for presenting, discussing, and archiving proposals
-for changes to the [SML Basis Library Specification](http://sml-family.org/Basis/).
+The purpose of this wiki is to provide a home for presenting, revising, and archiving proposals
+for improvements to the [SML Basis Library Specification](http://sml-family.org/Basis/).
+In addition to this wiki, we use the git repository to hold sample implementations and test
+suites, and the github issue tracker to organize the individual proposals.
 
 ## Pending proposals
 
 * [[2015-001 Correction to ListPair]]
 * [[2015-002 Addition of Either module]]
+  [ (Sample code repository) ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2015/002)
 * [[2015-003 Additional operations on sequences]]
+  [ (Sample code repository) ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2015/003)
 
 ## Approved proposals
