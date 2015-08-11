@@ -4,7 +4,7 @@
 **Author:** Ken Friis Larsen<br/>
 **Last revised:** August 11, 2015<br/>
 **Status:** proposed<br/>
-**Discussion:** 
+**Discussion:** [issue #4](https://github.com/SMLFamily/BasisLibrary/issues/4)
 
 ***
 
