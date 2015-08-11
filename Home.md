@@ -14,5 +14,7 @@ suites, and the github issue tracker to organize the individual proposals.
 * **[[2015-003 Additional operations on sequences]]** <br/>
   [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2015/003) <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/3)
+* **[[2015-004 Addition of Buffer module]]** <br/>
+  [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/4)
 
 ## Approved proposals
