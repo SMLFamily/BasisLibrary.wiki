@@ -75,6 +75,19 @@ that decision.
 
 ***
 
+### Impact
+
+Adopting this proposal should not affect existing programs.
+
+***
+
+### Rationale
+
+This module is a natural candidate for inclusion in the Basis Library.  Similar structures
+have been found to be useful in other functional languages.
+
+***
+
 ### History
 
 * [2015-08-03] Proposed
