@@ -73,15 +73,11 @@ As with the `list` and `option` datatypes, it may also be useful to promote the 
 datatype to the pervasive environment, but we should allow experience to inform
 that decision.
 
-***
-
-### Impact
+#### Impact
 
 Adopting this proposal should not affect existing programs.
 
-***
-
-### Rationale
+#### Rationale
 
 This module is a natural candidate for inclusion in the Basis Library.  Similar structures
 have been found to be useful in other functional languages.
