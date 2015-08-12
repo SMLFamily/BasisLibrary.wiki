@@ -82,7 +82,7 @@ Adopting this proposal should not affect existing programs.
 #### Rationale
 
 This module is a natural candidate for inclusion in the Basis Library.  Similar structures
-have been found to be useful in other functional languages, for instance `StringBuilder` in Java and the [`Buffer` module in O'Caml](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Buffer.html) (the original inspiration for this module).
+have been found to be useful in other programming languages, for instance `StringBuilder` in Java and the [`Buffer` module in O'Caml](http://caml.inria.fr/pub/docs/manual-ocaml/libref/Buffer.html) (the original inspiration for this module).
 
 ***
 
