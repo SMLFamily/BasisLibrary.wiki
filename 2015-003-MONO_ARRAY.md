@@ -37,3 +37,5 @@ follows the `toType`/`fromType` naming convention.
 
 
 #### Rationale
+
+These additions track the changes to the `Array` structure.

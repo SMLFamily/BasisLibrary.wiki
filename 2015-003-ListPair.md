@@ -2,10 +2,6 @@
 structure ListPair : LIST_PAIR
 ```
 
-The `ListPair` structure does not provide a version of the `mapPartial` function, which was an
-oversight in the original design.  Furthermore, the `ListPair` module should mirror at least some of
-the proposed `List` module operations.
-
 This page is part of proposal [[2015-003 | 2015-003 Additional operations on sequences]].
 
 ***
@@ -110,4 +106,8 @@ ave different lengths (assuming that `f` terminates normally).
 
 
 #### Rationale
+
+The `ListPair` structure does not provide a version of the `mapPartial` function, which was an
+oversight in the original design.  Furthermore, the `ListPair` module should mirror those additional
+`List` operations for which it makes sense.
 

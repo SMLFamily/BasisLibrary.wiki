@@ -36,3 +36,5 @@ Will raise the `Size` exception if the resulting vector would exceed `maxLen` el
 
 
 #### Rationale
+
+These additions track the changes to the `Vector` structure.
