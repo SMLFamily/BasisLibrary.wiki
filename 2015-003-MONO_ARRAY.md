@@ -35,8 +35,5 @@ returns a vector of the elements of the array `arr`.
 The `toVector` function is the same as the existing `vector` function, but it
 follows the `toType`/`fromType` naming convention.
 
-***
 
-## Feedback
-
-Feedback about the `Array` module should be added here.
+#### Rationale

@@ -34,8 +34,5 @@ Will raise the `Size` exception if the resulting vector would exceed `maxLen` el
 returns the vector formed by adding the element `x` to the beginning of the vector `vec`.
 Will raise the `Size` exception if the resulting vector would exceed `maxLen` elements.
 
-***
 
-## Feedback
-
-Feedback about the `MONO_VECTOR` signature should be added here.
+#### Rationale

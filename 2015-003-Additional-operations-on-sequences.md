@@ -21,10 +21,41 @@ We put each module on its own page, but the collection of pages is meant to be c
 * [[ structure Array : ARRAY | 2015-003 Array]]
 * [[ signature MONO_ARRAY | 2015-003 MONO_ARRAY]]
 
-***
+#### Impact
+
+This propsal adds new variables to existing basis modules.  Most code should be unaffected,
+but there are a few uncommon situations where existing code will break.  These situations
+include
+
+* code that opens an extended structure in a context where the new identifiers are already
+  bound.  For example
+  ```sml
+    fun fold x = x
+    open Option
+    val y = map fold (SOME 1)
+  ```
+
+* code that includes an extended signature in a context where the new identifiers are already
+  bound.  For example
+  ```sml
+    sig
+      val fold : 'a -> 'a
+      include OPTION
+    end
+  ```
+
+* structures that match the old signature, but do not inlcude an implementation of the new
+  operations.
+
+#### Rationale
+
+This proposal adds various useful utility functions to the various sequence types in
+the Basis Library.  Each module has a more detailed discussion of the rationale.
 
 ### History
 
+* [2015-08-12] Various tweaks to the format of the proposal and added impact and rationale
+  sections.
 * [2015-08-03] Proposed
 
 ***

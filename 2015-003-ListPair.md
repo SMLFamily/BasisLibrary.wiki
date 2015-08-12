@@ -108,8 +108,6 @@ longer list are ignored.
 The same as `foldri`, except that it raises the `UnequalLengths` exception if the lists
 ave different lengths (assuming that `f` terminates normally).
 
-***
 
-## Feedback
+#### Rationale
 
-Feedback about the `ListPair` module should be added here.
