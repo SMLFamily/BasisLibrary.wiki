@@ -20,6 +20,7 @@ We put each module on its own page, but the collection of pages is meant to be c
 * [[ signature MONO_VECTOR | 2015-003 MONO_VECTOR]]
 * [[ structure Array : ARRAY | 2015-003 Array]]
 * [[ signature MONO_ARRAY | 2015-003 MONO_ARRAY]]
+* [[ signature TEXT | 2015-003 TEXT]]
 
 #### Impact
 
