@@ -20,7 +20,7 @@ For example, consider the expression
 The Basis Library specification states that it is equivalent to
 
 ```sml
-   List.app (fn _ => raise Fail "fail") (ListPair.zipEq ([1], [1, 2])
+   List.app (fn _ => raise Fail "fail") (ListPair.zipEq ([1], [1, 2]))
 ```
 
 but a direct (and efficient) implementation of `ListPair.app` will raise the `Fail`
