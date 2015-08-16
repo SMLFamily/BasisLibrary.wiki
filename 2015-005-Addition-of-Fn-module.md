@@ -33,7 +33,7 @@ is the identity function. Thus, `id a` is equivalent to `a`.
 * `val const : 'a -> 'b -> 'a`<br/>
 `const a` is a constant function that always returns `a`. Thus, `const a b` is equivalent to `a` (except for possible side-effects in `b`).
 
-* val apply : ('a -> 'b) * 'a -> 'b<br/>
+* `val apply : ('a -> 'b) * 'a -> 'b`<br/>
 `apply (f,a)` applies `f` to `a`. Thus, it is equivalent to `f a`.
 
 * `val o : ('b -> 'c) * ('a -> 'b) -> ('a -> 'c)`<br/>
