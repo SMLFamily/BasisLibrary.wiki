@@ -52,10 +52,10 @@ signature WORD =
 
 ### `CHAR`
 
-* `isBinDigit c<br/>
+* `isBinDigit c`<br/>
 returns `true` iff `c` is a binary digit (i.e., `0` or `1`).
 
-* `isOctDigit c<br/>
+* `isOctDigit c`<br/>
 returns `true` iff `c` is an octal digit (i.e., `0` to `7`).
 
 * `scanC getc strm`<br/>
