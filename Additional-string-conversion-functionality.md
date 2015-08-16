@@ -99,7 +99,7 @@ The modifications to scanners for integers and words are proposed to adapt to th
 
 #### Impact
 
-The change of the integer/word sanning functions might affect existing programs, and make them consider more input valid. However, it is unlikely that this breaks programs.
+The change of the integer/word scanning functions might affect existing programs, and make them consider more input valid. However, it seems unlikely that this breaks programs.
 
 ***
 
