@@ -74,9 +74,9 @@ scans a string as an SML / C source program string, converting escape sequences 
 like before, except that underscores are allowed to separate digits. The scan function thus accepts the following formats:
 ```
         StringCvt.BIN   [+~-]?[0-1_]*[0-1][0-1_]*
-	StringCvt.OCT   [+~-]?[0-7_]*[0-7][0-7_]*
-	StringCvt.DEC   [+~-]?[0-9_]*[0-9][0-9_]*
-	StringCvt.HEX   [+~-]?(0x|0X)?[0-9a-fA-F_]*[0-9a-fA-F][0-9a-fA-F_]*
+        StringCvt.OCT   [+~-]?[0-7_]*[0-7][0-7_]*
+        StringCvt.DEC   [+~-]?[0-9_]*[0-9][0-9_]*
+        StringCvt.HEX   [+~-]?(0x|0X)?[0-9a-fA-F_]*[0-9a-fA-F][0-9a-fA-F_]*
 ```
 
 ### `WORD`
@@ -86,9 +86,9 @@ like before, except that underscores are allowed to separate digits. The scan fu
 like before, except that underscores are allowed to separate digits. The scan function thus accepts the following formats:
 ```
         StringCvt.BIN   (0w)?[0-1_]*[0-1][0-1_]*
-	StringCvt.OCT   (0w)?[0-7_]*[0-7][0-7_]*
-	StringCvt.DEC   (0w)?[0-9_]*[0-9][0-9_]*
-	StringCvt.HEX   (0wx|0wX|0x|0X)?[0-9a-fA-F_]*[0-9a-fA-F][0-9a-fA-F_]*
+        StringCvt.OCT   (0w)?[0-7_]*[0-7][0-7_]*
+        StringCvt.DEC   (0w)?[0-9_]*[0-9][0-9_]*
+        StringCvt.HEX   (0wx|0wX|0x|0X)?[0-9a-fA-F_]*[0-9a-fA-F][0-9a-fA-F_]*
 ```
 
 #### Rationale
