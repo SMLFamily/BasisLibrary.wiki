@@ -1,4 +1,4 @@
-## Proposal 2015-005
+## Proposal 2015-006
 ### Additional string conversion functionality
 
 **Author:** Andreas Rossberg<br/>
