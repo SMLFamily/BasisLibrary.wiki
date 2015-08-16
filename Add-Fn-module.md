@@ -1,4 +1,4 @@
-## Proposal 2015-006
+## Proposal 2015-005
 ### Addition of `Fn` module
 
 **Author:** Andreas Rossberg<br/>
