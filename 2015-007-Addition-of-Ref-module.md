@@ -30,7 +30,7 @@ structure Ref : REF
 
 #### Description
 
-* `datatype `a ref`<br/>
+* `datatype 'a ref`<br/>
 The type of mutable references (same as the global type `ref`).
 
 * `! r`<br/>
@@ -52,7 +52,8 @@ Applies the function `f` to the value referred to by the reference `r`. Equivale
 Creates a new reference that refers to the value `f a`, where `a` is the value referred to to by `r`. Equivalent to `ref (f (!r))`.
 
 * `modify f r`<br/>
-Makes the reference `r` refer to the value `f a`, where `a` is the value previously referred to. Equivalent to `r := f (!r)`.
+Makes the reference `r` refer to the value `f a`, where `a` is the value previously referred to.
+This expression is equivalent to `r := f (!r)`.
 
 
 #### Rationale
