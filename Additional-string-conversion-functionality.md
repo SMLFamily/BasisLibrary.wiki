@@ -59,19 +59,19 @@ returns `true` iff `c` is a binary digit (i.e., `0` or `1`).
 returns `true` iff `c` is an octal digit (i.e., `0` to `7`).
 
 * `scanC getc strm`<br/>
-scans a character (including space) or a C escape sequence representing a character from the prefix of a string. Similar to scan, except that it uses C escape conventions, like the function fromCString.
+scans a character (including space) or a C escape sequence representing a character from the prefix of a string. Similar to `scan`, except that it uses C escape conventions, like the function `fromCString`.
 
 ### `STRING`
 
 * `scan getc strm`<br/>
 * `scanC getc strm`<br/>
-scans a string as an SML / C source program string, converting escape sequences into the appropriate characters. These functions are similar tofromString and fromCString, but can convert from arbitrary streams.
+scans a string as an SML / C source program string, converting escape sequences into the appropriate characters. These functions are similar to `fromString` and `fromCString`, but can convert from arbitrary streams.
 
 ### `INTEGER`
 
 * `fromString s`<br/>
 * `scan getc strm`<br/>
-like before, except that underscores are allowed to separate digits. The scan function thus accepts the following formats:
+like before, except that underscores are allowed to separate digits. The `scan` function thus accepts the following formats:
 ```
 StringCvt.BIN   [+~-]?[0-1_]*[0-1][0-1_]*
 StringCvt.OCT   [+~-]?[0-7_]*[0-7][0-7_]*
@@ -83,7 +83,7 @@ StringCvt.HEX   [+~-]?(0x|0X)?[0-9a-fA-F_]*[0-9a-fA-F][0-9a-fA-F_]*
 
 * `fromString s`<br/>
 * `scan getc strm`<br/>
-like before, except that underscores are allowed to separate digits. The scan function thus accepts the following formats:
+like before, except that underscores are allowed to separate digits. The `scan` function thus accepts the following formats:
 ```
 StringCvt.BIN   (0w)?[0-1_]*[0-1][0-1_]*
 StringCvt.OCT   (0w)?[0-7_]*[0-7][0-7_]*
