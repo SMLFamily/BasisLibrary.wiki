@@ -2,7 +2,7 @@
 ### Addition of `Either` module
 
 **Author:** John Reppy<br/>
-**Last revised:** August 3, 2015<br/>
+**Last revised:** August 16, 2015<br/>
 **Status:** proposed<br/>
 **Discussion:** [issue #2](https://github.com/SMLFamily/BasisLibrary/issues/2)<br/>
 
@@ -27,6 +27,10 @@ signature EITHER =
     val app : ('left -> unit) * ('right -> unit)
               -> ('left, 'right) either
                 -> unit
+    val fold : ('left * 'b -> 'b) * ('right * 'b -> 'b)
+               -> 'b -> ('left, 'right) either -> 'b
+
+    val proj : ('a, 'a) either -> 'a
 
     val partition : (('left, 'right) either) list -> ('left list * 'right list)
 
@@ -59,6 +63,13 @@ maps `fl` over the contents of left values and +fr+ over the contents of right v
 * `app (fl, fr) sm`<br/>
 applies `fl` to the contents of left values and `fr` to the contents of right values.
 
+* `fold (fl, fr) init sm`<br/>
+computes `fx (v, init)`, where `v` is the contents of `sm` and `fx` is either `fl`
+(if `sm` is a left value) or `fr` (if `sm` is a right value).
+
+* `proj sm`<br/>
+projects out the contents of `sm`.
+
 * `partition sms`<br/>
 partitions the list of sum values into a list of left values and a list of right values.
 
@@ -85,6 +96,9 @@ have been found to be useful in other functional languages.
 ***
 
 ### History
+
+* [2015-08-17] Added `fold` and `proj` functions, which were suggested by
+  [Matthew Fluet](https://github.com/MatthewFluet).
 
 * [2015-08-03] Proposed
 
