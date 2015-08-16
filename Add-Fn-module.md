@@ -1,10 +1,10 @@
-## Proposal 2015-005
+## Proposal 2015-006
 ### Addition of `Fn` module
 
 **Author:** Andreas Rossberg<br/>
 **Last revised:** August 16, 2015<br/>
 **Status:** proposed<br/>
-**Discussion:** [issue #5](https://github.com/SMLFamily/BasisLibrary/issues/5)<br/>
+**Discussion:** [issue #6](https://github.com/SMLFamily/BasisLibrary/issues/6)<br/>
 
 ***
 
