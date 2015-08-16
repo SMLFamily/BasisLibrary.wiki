@@ -17,12 +17,12 @@ suites, and the github issue tracker to organize the individual proposals.
 * **[[2015-004 Addition of Buffer module]]** <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/4)
 * **[[2015-005 Addition of Fn module]]** <br/>
-  [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/5)
-* **[[2015-006 Additional string conversion functionality]]** <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/6)
-* **[[2015-007 Addition of Ref module]]** <br/>
+* **[[2015-006 Additional string conversion functionality]]** <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/7)
-* **[[2015-008 Additional math functions]]** <br/>
+* **[[2015-007 Addition of Ref module]]** <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/8)
+* **[[2015-008 Additional math functions]]** <br/>
+  [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/9)
 
 ## Approved proposals
