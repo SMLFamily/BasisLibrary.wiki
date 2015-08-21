@@ -53,7 +53,7 @@ is equivalent to `f (y, x)`; _i.e._, `flip f` flips the argument order of the bi
 
 * `repeat n f`<br>
 returns the n-fold composition of `f`.
-If `n` is less than or equal to zero, then `repeat n f` is the identity function.
+If `n` is less than or equal to zero, then `repeat n f` returns the identity function.
     
 
 #### Discussion
