@@ -9,17 +9,18 @@
 ***
 
 #### Synopsis
+
 ```sml
 signature FN =
   sig
-    val id :      'a -> 'a
-    val const :   'a -> 'b -> 'a
-    val apply :   ('a -> 'b) * 'a -> 'b
-    val o :       ('b -> 'c) * ('a -> 'b) -> ('a -> 'c)
-    val curry :   ('a * 'b -> 'c) -> ('a -> 'b -> 'c)
+    val id      : 'a -> 'a
+    val const   : 'a -> 'b -> 'a
+    val apply   : ('a -> 'b) * 'a -> 'b
+    val o       : ('b -> 'c) * ('a -> 'b) -> ('a -> 'c)
+    val curry   : ('a * 'b -> 'c) -> ('a -> 'b -> 'c)
     val uncurry : ('a -> 'b -> 'c) -> ('a * 'b -> 'c)
-    val flip :    ('a * 'b -> 'c) -> ('b * 'a -> 'c)
-    val repeat :  int -> ('a -> 'a) -> ('a -> 'a)
+    val flip    : ('a * 'b -> 'c) -> ('b * 'a -> 'c)
+    val repeat  : int -> ('a -> 'a) -> ('a -> 'a)
   end
 
   structure Fn : FN
@@ -27,34 +28,37 @@ signature FN =
 
 #### Description
 
-* `val id : 'a -> 'a`<br/>
-is the identity function. Thus, `id a` is equivalent to `a`.
+* `id x`<br/>
+returns the value `x` (`id` is the polymorphic identity function).
 
-* `val const : 'a -> 'b -> 'a`<br/>
-`const a` is a constant function that always returns `a`. Thus, `const a b` is equivalent to `a` (except for possible side-effects in `b`).
+* `const x y`<br/>
+returns the value x.
 
-* `val apply : ('a -> 'b) * 'a -> 'b`<br/>
-`apply (f,a)` applies `f` to `a`. Thus, it is equivalent to `f a`.
+* `apply (f, x)`<br/>
+applies the function `f` to `x`. Thus, it is equivalent to `f a`.
 
-* `val o : ('b -> 'c) * ('a -> 'b) -> ('a -> 'c)`<br/>
-`f o g` is the function composition of `f` and `g`. Thus, `(f o g) a` is equivalent to `f (g a)`. This is the same as the global `o` operator.
+* `f o g`<br/>
+is the function composition of `f` and `g`. Thus, `(f o g) x` is equivalent to `f (g x)`.
+This function is the same as the global `o` operator and is also part of the `General` structure.
 
-* `val curry : ('a * 'b -> 'c) -> ('a -> 'b -> 'c)`<br/>
-`curry f` transforms the binary function `f` into curried form. Thus, `curry f a b` is equivalent to `f (a,b)`.
+* `curry f x y`<br/>
+is equivalent to `f (x, y)`; _i.e._, `curry f` transforms the binary function `f` into curried form.
 
-* `val uncurry : ('a -> 'b -> 'c) -> ('a * 'b -> 'c)`<br/>
-`uncurry f` transforms a curried function `f` into a binary function. Thus, `uncurry f (a,b)` is equivalent to `f a b`. This function is the inverse of `curry`.
+* `uncurry f (x, y)`<br/>
+is equivalent to `f x y`; _i.e._, `uncurry f` transforms the curried function `f` into a binary function.
+This function is the inverse of `curry`.
 
-* `val flip : ('a * 'b -> 'c) -> ('b * 'a -> 'c)`<br/>
-`flip f` switches the argument order of the binary function `f`. Thus, `flip f (a,b)` is equivalent to `f (b,a)`.
+* `flip f (x, y)`<br/>
+is equivalent to `f (y, x)`; _i.e._, `flip f` flips the argument order of the binary function `f`.
 
-* `val repeat : int -> ('a -> 'a) -> ('a -> 'a)`<br/>
-`repeat n f` is the n-fold composition of `f`. Thus, `repeat n f a` is equivalent to `f (... (f a)...)`, where `f` occurs `n` times.
+* `repeat n f`<br>
+returns the n-fold composition of `f`.
+If `n` is less than or equal to zero, then `repeat n f` is the identity function.
     
 
 #### Discussion
 
-Other combinators could be added. These are the once that I have needed most in practice.
+Other combinators could be added. These are the ones that I have needed most in practice.
 
 #### Impact
 
@@ -62,13 +66,18 @@ Adopting this proposal should not affect existing programs.
 
 #### Rationale
 
-The need for basic higher-order functions like `id` and `const` arises all the time in combination with other functionals. So far, the SML Basis has lacked any of these functions, although they are standard in the libraries of most other functional programming languages.
+The need for basic higher-order functions like `id` and `const` arises all the time in combination with other functionals.
+So far, the SML Basis has lacked any of these functions, although they are standard in the libraries of most other functional programming languages.
 
-This module also provides a more natural home for the existing `o` operator.
+This module also provides a more natural home for the existing `o` operator, but it would also
+remain in the `General` structure for backward compatibility.
 
 ***
 
 ### History
+
+* [2015-08-21] Reworked function descriptions to follow standard style
+    \[[JHR](https://github.com/JohnReppy)].
 
 * [2015-08-16] Proposed
 
