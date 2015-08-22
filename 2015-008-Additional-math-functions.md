@@ -11,15 +11,16 @@
 #### Synopsis
 
 ```sml
-signature MATH =
-  sig
-    ...
-    val asinh : real -> real
-    val acosh : real -> real
-    val atanh : real -> real
-  end
+signature MATH
+```
 
-structure Math : MATH
+This proposal adds the inverse hyperbolic functions to the `MATH` signature.
+
+#### Interface
+```sml
+val asinh : real -> real
+val acosh : real -> real
+val atanh : real -> real
 ```
 
 #### Description
@@ -39,7 +40,7 @@ structure Math : MATH
 
 #### Rationale
 
-These are fairly standard in contemporary language's math libraries.
+These functions are fairly standard in contemporary languages' math libraries.
 
 #### Impact
 
@@ -48,6 +49,9 @@ The addition of these functions should not affect existing programs.
 ***
 
 ### History
+
+* [2015-08-22] Added more detailed description of functions and made some formatting
+  changes for consistency.
 
 * [2015-08-16] Proposed
 
