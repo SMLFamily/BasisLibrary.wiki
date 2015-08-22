@@ -25,10 +25,17 @@ structure Math : MATH
 #### Description
 
 * `asinh x`<br/>
-* `acosh x`<br/>
-* `atanh x`<br/>
-The inverse functions of the respective hyperbolic functions `sinh`, `cosh` and `tanh`.
+  returns the arc hyperbolic sine of `x`, expressed in radians.  It is the inverse of the `sinh` function.
 
+* `acosh x`<br/>
+  returns the nonnegative arc hyperbolic cosine of `x`, expressed in radians.
+  It is the inverse of the `cosh` function.
+  If `x` is less than `0`, then the `Domain` exception is raised.
+
+* `atanh x`<br/>
+  returns the arc hyperbolic tangent of `x`, expressed in radians.
+  It is the inverse of the `tanh` function.
+  The `Domain` exception is raised if `x` is less than `~1.0` or greater than `1.0`.
 
 #### Rationale
 
