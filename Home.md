@@ -24,5 +24,7 @@ suites, and the github issue tracker to organize the individual proposals.
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/8)
 * **[[2015-008 Additional math functions]]** <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/9)
+* **[[2015-009 Policy for exceptions and partial applications]]** <br/>
+  [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/11)
 
 ## Approved proposals
