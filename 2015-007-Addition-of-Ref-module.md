@@ -17,7 +17,7 @@ signature REF =
 
     val !        : 'a ref -> 'a
     val :=       : 'a ref * 'a -> unit
-    val exchange : 'a ref * ‘a -> ‘a
+    val exchange : 'a ref * 'a -> 'a
     val swap     : 'a ref * 'a ref -> unit
 
     val app    : ('a -> unit) -> 'a ref -> unit
