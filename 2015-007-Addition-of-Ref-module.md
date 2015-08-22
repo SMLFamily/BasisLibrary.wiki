@@ -15,13 +15,13 @@ signature REF =
   sig
     datatype ref = datatype ref
 
-    val ! : 'a ref -> 'a
-    val := : 'a ref * 'a -> unit
+    val !        : 'a ref -> 'a
+    val :=       : 'a ref * 'a -> unit
     val exchange : 'a ref * ‘a -> ‘a
-    val swap : 'a ref * 'a ref -> unit
+    val swap     : 'a ref * 'a ref -> unit
 
-    val app : ('a -> unit) -> 'a ref -> unit
-    val map : ('a -> 'b) -> 'a ref -> 'b ref
+    val app    : ('a -> unit) -> 'a ref -> unit
+    val map    : ('a -> 'b) -> 'a ref -> 'b ref
     val modify : ('a -> 'a) -> 'a ref -> unit
   end
 
@@ -35,9 +35,11 @@ The type of mutable references (same as the global type `ref`).
 
 * `! r`<br/>
 Returns the value referred to by `r`.
+This function is the same as the global `!` operator and is also part of the `General` structure.
 
 * `r := a`<br/>
 Makes the reference `r` refer to value `a`.
+This function is the same as the global `:=` operator and is also part of the `General` structure.
 
 * `exchange (r, a)`<br/>
 Makes the reference `r` refer to value `a` and returns the previously referenced value in a single operation.
@@ -60,7 +62,7 @@ This expression is equivalent to `r := f (!r)`.
 
 This module provides a few combinators that are sometimes useful when applying higher-order functions to data structures containing references.
 
-It also provides a natural home for the existing toplevel operators.
+It also provides a natural home for the existing toplevel operators, but they would also remain in the `General` structure for backward compatibility.
 
 #### Impact
 
@@ -69,6 +71,9 @@ The addition of this module does not affect existing programs.
 ***
 
 ### History
+
+* [2015-08-22] Added some text about the operators that are also in the `General` structure.
+    \[[JHR](https://github.com/JohnReppy)].
 
 * [2015-08-16] Proposed
 
