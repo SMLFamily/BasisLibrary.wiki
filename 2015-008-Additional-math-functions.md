@@ -30,12 +30,12 @@ structure Math : MATH
 * `acosh x`<br/>
   returns the nonnegative arc hyperbolic cosine of `x`, expressed in radians.
   It is the inverse of the `cosh` function.
-  If `x` is less than `0`, then the `Domain` exception is raised.
+  If `x < 1.0`, then the `Domain` exception is raised.
 
 * `atanh x`<br/>
   returns the arc hyperbolic tangent of `x`, expressed in radians.
   It is the inverse of the `tanh` function.
-  The `Domain` exception is raised if `x` is less than `~1.0` or greater than `1.0`.
+  The `Domain` exception is raised if `x <= ~1.0` or `1.0 <= x`.
 
 #### Rationale
 
