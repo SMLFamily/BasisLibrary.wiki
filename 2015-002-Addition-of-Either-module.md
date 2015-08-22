@@ -2,7 +2,7 @@
 ### Addition of `Either` module
 
 **Author:** John Reppy<br/>
-**Last revised:** August 16, 2015<br/>
+**Last revised:** August 17, 2015<br/>
 **Status:** proposed<br/>
 **Discussion:** [issue #2](https://github.com/SMLFamily/BasisLibrary/issues/2)<br/>
 
@@ -10,33 +10,36 @@
 
 #### Synopsis
 ```sml
-signature EITHER =
-  sig
+signature EITHER
+structure Either :> EITHER
+```
 
-    datatype ('left, 'right) either = INL of 'left | INR of 'right
+The `Either` structure provides a polymorphic disjoint-sum type with associated
+operations.
 
-    val isLeft  : ('left, 'right) either -> bool
-    val isRight : ('left, 'right) either -> bool
+#### Interface
 
-    val asLeft  : ('left, 'right) either -> 'left option
-    val asRight : ('left, 'right) either -> 'right option
+```sml
+datatype ('left, 'right) either = INL of 'left | INR of 'right
 
-    val map : ('ldom -> 'lrng) * ('rdom -> 'rrng)
-              -> ('ldom, 'rdom) either
-                -> ('lrng, 'rrng) either
-    val app : ('left -> unit) * ('right -> unit)
-              -> ('left, 'right) either
-                -> unit
-    val fold : ('left * 'b -> 'b) * ('right * 'b -> 'b)
-               -> 'b -> ('left, 'right) either -> 'b
+val isLeft  : ('left, 'right) either -> bool
+val isRight : ('left, 'right) either -> bool
 
-    val proj : ('a, 'a) either -> 'a
+val asLeft  : ('left, 'right) either -> 'left option
+val asRight : ('left, 'right) either -> 'right option
 
-    val partition : (('left, 'right) either) list -> ('left list * 'right list)
+val map : ('ldom -> 'lrng) * ('rdom -> 'rrng)
+	  -> ('ldom, 'rdom) either
+	    -> ('lrng, 'rrng) either
+val app : ('left -> unit) * ('right -> unit)
+	  -> ('left, 'right) either
+	    -> unit
+val fold : ('left * 'b -> 'b) * ('right * 'b -> 'b)
+	   -> 'b -> ('left, 'right) either -> 'b
 
-  end
+val proj : ('a, 'a) either -> 'a
 
-  structure Either : EITHER
+val partition : (('left, 'right) either) list -> ('left list * 'right list)
 ```
 
 #### Description

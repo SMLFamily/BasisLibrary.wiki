@@ -8,14 +8,24 @@ This page is part of proposal [[2015-003 | 2015-003 Additional operations on seq
 
 #### Synopsis
 ```sml
+signature LIST_PAIR
+structure ListPair :> LIST_PAIR
+```
+This proposal adds additional functions to the `ListPair` module.
+
+#### Interface
+```sml
 val appi          : (int * 'a * 'b -> unit) -> 'a list * 'b list -> unit
 val appiEq        : (int * 'a * 'b -> unit) -> 'a list * 'b list -> unit
+
 val mapi          : (int * 'a * 'b -> 'c) -> 'a list * 'b list -> 'c list
 val mapiEq        : (int * 'a * 'b -> 'c) -> 'a list * 'b list -> 'c list
+
 val mapPartial    : ('a * 'b -> 'c option) -> 'a list * 'b list -> 'c list
 val mapPartialEq  : ('a * 'b -> 'c option) -> 'a list * 'b list -> 'c list
 val mapPartiali   : (int * 'a * 'b -> 'c option) -> 'a list * 'b list -> 'c list
 val mapPartialiEq : (int * 'a * 'b -> 'c option) -> 'a list * 'b list -> 'c list
+
 val foldli        : (int * 'a * 'b * 'c -> 'c) -> 'c -> 'a list * 'b list -> 'c
 val foldliEq      : (int * 'a * 'b * 'c -> 'c) -> 'c -> 'a list * 'b list -> 'c
 val foldri        : (int * 'a * 'b * 'c -> 'c) -> 'c -> 'a list * 'b list -> 'c

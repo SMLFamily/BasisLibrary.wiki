@@ -2,7 +2,7 @@
 ### Additional math functions
 
 **Author:** Andreas Rossberg<br/>
-**Last revised:** August 16, 2015<br/>
+**Last revised:** August 22, 2015<br/>
 **Status:** proposed<br/>
 **Discussion:** [issue #9](https://github.com/SMLFamily/BasisLibrary/issues/9)<br/>
 
@@ -52,6 +52,7 @@ The addition of these functions should not affect existing programs.
 
 * [2015-08-22] Added more detailed description of functions and made some formatting
   changes for consistency.
+    \[[JHR](https://github.com/JohnReppy)].
 
 * [2015-08-16] Proposed
 
