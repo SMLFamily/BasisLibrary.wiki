@@ -87,7 +87,7 @@ published version of the original specification.  These conventions are
 
 The copyright of a proposal, its APIs, reference implementations, and test suites belongs to
 the author(s) of the proposal, but to promote easy adoption, proposals must be released
-under liberal licensing scheme.
+under a liberal licensing scheme.
 Specifically, all proposals, including the APIs contained in the proposal, must be released under
 the [Creative Commons license](http://creativecommons.org/licenses/by/4.0/), and the supporting
 reference implementations and test suites must be released under the
