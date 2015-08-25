@@ -1,7 +1,8 @@
-## Guidelines for submitting a proposal \[ DRAFT ]
+## Guidelines for Standard ML Basis Library proposals  \[ DRAFT ]
 
 *This page is a draft of guidelines for what is required when submitting a
-SML Basis Library proposal*
+SML Basis Library proposal.
+Please use [issue 11](https://github.com/SMLFamily/BasisLibrary/issues/11) to discuss these guidelines.*
 
 ### Overview
 
@@ -46,9 +47,14 @@ Additional details about the format and content of proposals are given below.
 
 Proposals should follow the style of the [Basis Library Specification manual
 pages](http://sml-family.org/Basis/manpages.html), but with some additional
-sections.  
+sections.  An example proposal that provides a template for future proposals
+can be found in the
+[`Code/example`](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/example)
+directory.
 
-**TODO:** provide a template file for proposals.
+Proposals that include multiple interfaces (as opposed to a single interfaces
+with multiple implementations), should be split into multiple wiki pages (one
+per interface) with a root page that summarized the proposal.
 
 ### Sample implementations
 
@@ -63,10 +69,12 @@ an MLB build file named `sources.mlb`.
 
 ### Test cases
 
-In addtion to a reference implementation, proposals should also include
-test cases when appropriate.
-
-**TODO:** develop a common testing infrastructure.
+In addition to a reference implementation, proposals should also include
+test cases when appropriate.  The directory [`Code/testing`](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/testing)
+provides a testing infrastructure.  Using this infrastructure, each
+module in a proposal will have its own test suite (although the tests
+themselves can be in a single testing module) and will produce its
+own results file.
 
 ### Coding conventions
 Proposals for new Basis Library modules should follow the coding conventions used in the
