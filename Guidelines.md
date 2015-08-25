@@ -100,5 +100,9 @@ Specifically, all proposals, including the APIs contained in the proposal, must 
 the [Creative Commons license](http://creativecommons.org/licenses/by/4.0/), and the supporting
 reference implementations and test suites must be released under the
 [MIT open source license](http://opensource.org/licenses/MIT).
+Wiki pages automatically include a footer that links to the
+[Creative Commons license](http://creativecommons.org/licenses/by/4.0/).
+Source code should include a header comment that specifies that the code is covered by the
+[MIT open source license](http://opensource.org/licenses/MIT).
 
 ***
