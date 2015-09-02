@@ -12,15 +12,15 @@ This proposal includes the addition of additional operations on the various sequ
 They cover common cases that were omitted in the original version of the Basis Library.
 We put each module on its own page, but the collection of pages is meant to be considered as a single proposal.
 
-* [[ structure Option : OPTION |2015-003 Option]]
-* [[ structure List : LIST |2015-003 List]]
-* [[ structure ListPair : LIST_PAIR |2015-003 ListPair]]
-* [[ signature STRING |2015-003 STRING]]
-* [[ structure Vector : VECTOR | 2015-003 Vector]]
-* [[ signature MONO_VECTOR | 2015-003 MONO_VECTOR]]
-* [[ structure Array : ARRAY | 2015-003 Array]]
-* [[ signature MONO_ARRAY | 2015-003 MONO_ARRAY]]
-* [[ signature TEXT | 2015-003 TEXT]]
+* [[ structure Option : OPTION |2015-003a Option]]
+* [[ structure List : LIST |2015-003b List]]
+* [[ structure ListPair : LIST_PAIR |2015-003c ListPair]]
+* [[ signature STRING |2015-003d STRING]]
+* [[ structure Vector : VECTOR | 2015-003e Vector]]
+* [[ signature MONO_VECTOR | 2015-003f MONO_VECTOR]]
+* [[ structure Array : ARRAY | 2015-003g Array]]
+* [[ signature MONO_ARRAY | 2015-003h MONO_ARRAY]]
+* [[ signature TEXT | 2015-003i TEXT]]
 
 #### Impact
 
