@@ -54,7 +54,10 @@ directory.
 
 Proposals that include multiple interfaces (as opposed to a single interfaces
 with multiple implementations), should be split into multiple wiki pages (one
-per interface) with a root page that summarized the proposal.
+per interface) with a root page that summarized the proposal.  The root page
+should follow the naming convention described above (*i.e.*, *YYYY-DDD-NAME.ZZZ*)
+and the other pages should be named *YYYY-DDDA-NAME.ZZZ*, where *A* is
+`a`, `b`, `c`, _etc._, and *ZZZ* is the name of the API described by the page.
 
 ### Sample implementations
 
