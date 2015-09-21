@@ -2,7 +2,7 @@
 ### Addition of `Fn` module
 
 **Author:** Andreas Rossberg<br/>
-**Last revised:** August 21, 2015<br/>
+**Last revised:** September 21, 2015<br/>
 **Status:** proposed<br/>
 **Discussion:** [issue #6](https://github.com/SMLFamily/BasisLibrary/issues/6)<br/>
 
@@ -20,14 +20,16 @@ The `Fn` structure provides various combinators to aid computing with function v
 #### Interface
 
 ```sml
-val id      : 'a -> 'a
-val const   : 'a -> 'b -> 'a
-val apply   : ('a -> 'b) * 'a -> 'b
-val o       : ('b -> 'c) * ('a -> 'b) -> ('a -> 'c)
-val curry   : ('a * 'b -> 'c) -> ('a -> 'b -> 'c)
-val uncurry : ('a -> 'b -> 'c) -> ('a * 'b -> 'c)
-val flip    : ('a * 'b -> 'c) -> ('b * 'a -> 'c)
-val repeat  : int -> ('a -> 'a) -> ('a -> 'a)
+val id       : 'a -> 'a
+val const    : 'a -> 'b -> 'a
+val apply    : ('a -> 'b) * 'a -> 'b
+val o        : ('b -> 'c) * ('a -> 'b) -> ('a -> 'c)
+val curry    : ('a * 'b -> 'c) -> ('a -> 'b -> 'c)
+val uncurry  : ('a -> 'b -> 'c) -> ('a * 'b -> 'c)
+val flip     : ('a * 'b -> 'c) -> ('b * 'a -> 'c)
+val repeat   : int -> ('a -> 'a) -> ('a -> 'a)
+val equal    : ''a -> ''a -> bool
+val notEqual : ''a -> ''a -> bool
 ```
 
 #### Description
@@ -60,6 +62,11 @@ returns the n-fold composition of `f`.
 If `n` is zero, then `repeat n f` returns the identity function.
 If `n` is negative, then it raises the exception `Domain`.
 
+* `equal a b`<br>
+a curried version of the polymorphic equality function (`=`).
+
+* `equal a b`<br>
+a curried version of the polymorphic inequality function (`<>`).
 
 #### Discussion
 
