@@ -65,7 +65,7 @@ If `n` is negative, then it raises the exception `Domain`.
 * `equal a b`<br>
 a curried version of the polymorphic equality function (`=`).
 
-* `equal a b`<br>
+* `notEqual a b`<br>
 a curried version of the polymorphic inequality function (`<>`).
 
 #### Discussion
