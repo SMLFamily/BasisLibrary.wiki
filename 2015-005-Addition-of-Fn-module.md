@@ -88,6 +88,10 @@ remain in the `General` structure for backward compatibility.
 
 ### History
 
+* [2015-09-21] Added `equal` and `notEqual` functions as proposed by [Michael Norrish](https://github.com/mn200)
+  in the [discussion](https://github.com/SMLFamily/BasisLibrary/issues/6).
+    \[[JHR](https://github.com/JohnReppy)].
+
 * [2015-08-21] Reworked function descriptions to follow standard style
     \[[JHR](https://github.com/JohnReppy)].
 
