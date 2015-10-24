@@ -2,7 +2,7 @@
 ### Additional operations on sequences
 
 **Author:** John Reppy<br/>
-**Last revised:** August 3, 2015<br/>
+**Last revised:** October 24, 2015<br/>
 **Status:** proposed<br/>
 **Discussion:** [issue #3](https://github.com/SMLFamily/BasisLibrary/issues/3)<br/>
 
@@ -55,6 +55,7 @@ the Basis Library.  Each module has a more detailed discussion of the rationale.
 
 ### History
 
+* [2015-10-24] Added `mapUnzip` and `mapUnzipi` to the `ListPair` extensions.
 * [2015-08-12] Various tweaks to the format of the proposal and added impact and rationale
   sections.
 * [2015-08-03] Proposed

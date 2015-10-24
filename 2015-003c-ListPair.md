@@ -30,6 +30,9 @@ val foldli        : (int * 'a * 'b * 'c -> 'c) -> 'c -> 'a list * 'b list -> 'c
 val foldliEq      : (int * 'a * 'b * 'c -> 'c) -> 'c -> 'a list * 'b list -> 'c
 val foldri        : (int * 'a * 'b * 'c -> 'c) -> 'c -> 'a list * 'b list -> 'c
 val foldriEq      : (int * 'a * 'b * 'c -> 'c) -> 'c -> 'a list * 'b list -> 'c
+
+val unzipMap      : ('a -> 'b * 'c) -> 'a list -> 'b list * 'c list
+val unzipMapi	  : (int * 'a -> 'b * 'c) -> 'a list -> 'b list * 'c list
 ```
 
 #### Description
@@ -114,6 +117,24 @@ longer list are ignored.
 The same as `foldri`, except that it raises the `UnequalLengths` exception if the lists
 ave different lengths (assuming that `f` terminates normally).
 
+* `unzipMap f l`
+<br/>
+maps the function `f` over the list of elements of `l` from left to right,
+returning a pair of lists of results.
+It is equivalent to the expression
+```sml
+unzip (List.map f l)
+```
+
+* `unzipMapi f l`
+<br/>
+Live `mapUnzipi`, this function maps the function `f` over the of elements of `l`
+from left to right, returning a pair of lists of results, but it also
+supplies `f` with the index of the corresponding element.
+It is equivalent to the expression
+```sml
+unzip (List.mapi f l)
+```
 
 #### Rationale
 
