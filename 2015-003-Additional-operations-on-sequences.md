@@ -55,6 +55,8 @@ the Basis Library.  Each module has a more detailed discussion of the rationale.
 
 ### History
 
+* [2015-10-27] Added `find` and `findi` to the `ListPair` extensions (as suggested by
+  [Andreas Rossberg](https://github.com/rossberg)).
 * [2015-10-24] Added `mapUnzip` and `mapUnzipi` to the `ListPair` extensions.
 * [2015-08-12] Various tweaks to the format of the proposal and added impact and rationale
   sections.

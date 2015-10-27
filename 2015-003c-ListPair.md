@@ -31,6 +31,10 @@ val foldliEq      : (int * 'a * 'b * 'c -> 'c) -> 'c -> 'a list * 'b list -> 'c
 val foldri        : (int * 'a * 'b * 'c -> 'c) -> 'c -> 'a list * 'b list -> 'c
 val foldriEq      : (int * 'a * 'b * 'c -> 'c) -> 'c -> 'a list * 'b list -> 'c
 
+val find          : ('a * 'b -> bool) -> 'a list * 'b list -> ('a * 'b) option
+val findi         : (int * 'a * 'b -> bool) -> 'a list * 'b list
+                      -> (int * 'a * 'b) option
+
 val unzipMap      : ('a -> 'b * 'c) -> 'a list -> 'b list * 'c list
 val unzipMapi	  : (int * 'a -> 'b * 'c) -> 'a list -> 'b list * 'c list
 ```
@@ -117,6 +121,27 @@ longer list are ignored.
 The same as `foldri`, except that it raises the `UnequalLengths` exception if the lists
 ave different lengths (assuming that `f` terminates normally).
 
+* `find pred (xs, ys)`
+<br/>
+searches the list of pairs of elements generated
+from left to right from the lists `xs` and `ys` until it finds a pair `(x, y)`
+that satisfies the predicate `pred`.
+It returns the `SOME(x, y)` for the first such pair found; otherwise it returns
+`NONE` if no pair satisfying the predicate is found.
+It ignores excess elements if one of the lists is longer than the other.
+The above expression is equivalent to
+   ```sml
+  List.find pred (zip (xs, ys))
+   ```
+
+* `findi pred (xs, ys)`
+<br/>
+Like `find`, this function searches from right to left for a pair of elements
+that satisfy the predicate `pred`, but it also supplies the index of the pair
+to `pred` and, if it finds a pair `(x, y)` at index `i`, it returns `SOME(i, x, y)`.
+It returns `NONE` if no pair satisfying the predicate is found.
+It ignores excess elements if one of the lists is longer than the other.
+
 * `unzipMap f l`
 <br/>
 maps the function `f` over the list of elements of `l` from left to right,
@@ -125,7 +150,6 @@ It is equivalent to the expression
 ```sml
 unzip (List.map f l)
 ```
-
 * `unzipMapi f l`
 <br/>
 Live `mapUnzipi`, this function maps the function `f` over the of elements of `l`
