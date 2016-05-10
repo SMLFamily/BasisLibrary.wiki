@@ -4,7 +4,7 @@
 **Author:** John Reppy<br/>
 **Last revised:** May 9, 2016<br/>
 **Status:** proposed<br/>
-**Discussion:** [issue #12](https://github.com/SMLFamily/BasisLibrary/issues/12)<br/>
+**Discussion:** [issue #13](https://github.com/SMLFamily/BasisLibrary/issues/13)<br/>
 
 ***
 
