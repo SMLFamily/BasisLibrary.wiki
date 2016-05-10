@@ -30,7 +30,8 @@ returns the number of `1` bits in the word `w`.
 
 #### Rationale
 
-This operation is useful for implementing various data structures (*e.g.*, the
+This operation is useful for computing the Hamming distance between two words
+and for implementing various data structures (*e.g.*, the
 [Hash array mapped trie](https://en.wikipedia.org/wiki/Hash_array_mapped_trie)).
 There are two reasons for making it part of the Basis Library:
 
