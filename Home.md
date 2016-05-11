@@ -27,6 +27,7 @@ suites, and the github issue tracker to organize the individual proposals.
 * **[[2015-009 Policy for exceptions and partial applications]]** <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/11)
 * **[[2016-001 Add popCount to WORD signature]]** <br/>
+  [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2016/001) <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/13)
 
 ## Approved proposals
