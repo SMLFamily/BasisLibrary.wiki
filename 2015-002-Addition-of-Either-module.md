@@ -61,7 +61,7 @@ returns `SOME(x)` if `sm` is a left value with contents `x`, otherwise it return
 returns `SOME(x)` if `sm` is a right value with contents `x`, otherwise it returns `NONE`.
 
 * `map (fl, fr) sm`<br/>
-maps `fl` over the contents of left values and +fr+ over the contents of right values.
+maps `fl` over the contents of left values and `fr` over the contents of right values.
 
 * `app (fl, fr) sm`<br/>
 applies `fl` to the contents of left values and `fr` to the contents of right values.
