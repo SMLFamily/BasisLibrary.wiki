@@ -31,9 +31,17 @@ val asRight : ('left, 'right) either -> 'right option
 val map : ('ldom -> 'lrng) * ('rdom -> 'rrng)
 	  -> ('ldom, 'rdom) either
 	    -> ('lrng, 'rrng) either
+
+val mapLeft  : ('ldom -> 'lrng) -> ('ldom, 'rdom) either -> ('lrng, 'rdom) either
+val mapRight : ('rdom -> 'rrng) -> ('ldom, 'rdom) either -> ('ldom, 'rrng) either
+
 val app : ('left -> unit) * ('right -> unit)
 	  -> ('left, 'right) either
 	    -> unit
+
+val appLeft  : ('left -> unit) -> ('left, 'right) either -> unit
+val appRight : ('right -> unit) -> ('left, 'right) either -> unit
+
 val fold : ('left * 'b -> 'b) * ('right * 'b -> 'b)
 	   -> 'b -> ('left, 'right) either -> 'b
 
@@ -63,8 +71,20 @@ returns `SOME(x)` if `sm` is a right value with contents `x`, otherwise it retur
 * `map (fl, fr) sm`<br/>
 maps `fl` over the contents of left values and `fr` over the contents of right values.
 
+* `mapLeft f sm`<br/>
+maps the function `f` over the contents of left values and acts as the identity on right values.
+
+* `mapRight f sm`<br/>
+maps the function `f` over the contents of right values and acts as the identity on left values.
+
 * `app (fl, fr) sm`<br/>
 applies `fl` to the contents of left values and `fr` to the contents of right values.
+
+* `appLeft f sm`<br/>
+applies `f` to the contents of left values and ignores right values.
+
+* `appRight f sm`<br/>
+applies `f` to the contents of right values and ignores left values.
 
 * `fold (fl, fr) init sm`<br/>
 computes `fx (v, init)`, where `v` is the contents of `sm` and `fx` is either `fl`
@@ -99,6 +119,9 @@ have been found to be useful in other functional languages.
 ***
 
 ### History
+
+* [2016-08-10] Added `mapLeft`, `mapRight`, `appLeft`, and `appRight` functions, which were
+    suggested by [Andreas Rossberg](https://github.com/rossberg).
 
 * [2015-08-17] Added `fold` and `proj` functions, which were suggested by
   [Matthew Fluet](https://github.com/MatthewFluet).
