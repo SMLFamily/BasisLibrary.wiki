@@ -5,7 +5,7 @@
 **Managing editor:** Some Editor<br/>
 **Last revised:** September 6, 2016<br/>
 **Status:** proposed<br/>
-**Discussion:** [issue #XX](https://github.com/SMLFamily/BasisLibrary/issues/XX)<br/>
+**Discussion:** [issue #18](https://github.com/SMLFamily/BasisLibrary/issues/18)<br/>
 
 ***
 
