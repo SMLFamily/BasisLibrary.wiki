@@ -31,7 +31,7 @@ suites, and the github issue tracker to organize the individual proposals.
 * **[[2016-001 Add popCount to WORD signature]]** <br/>
   [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2016/001) <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/13)
-* **[[2016-002 Addition of `COMPILER_META` module]]** <br/>
+* **[[2016-002 Addition of COMPILER_META module]]** <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/18)
 * **[[2016-003 Relaxed conformance for less traditional kernels]]** <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/20)
