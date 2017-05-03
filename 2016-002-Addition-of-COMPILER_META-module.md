@@ -57,7 +57,7 @@ A list containing module information as implemented by the compiler.
 #### Discussion
 
 Modules that the compiler implements are not limited to the modules defined by the basis.
-Definers of modules should specify their unique string that exists in the 'definedBy' field
+Definers of modules should specify their unique string that exists in the `definedBy` field
 
 Possible alternatives are requiring a smackage file rather than generating one from a portable program.
 I could not tell if smackage could handle libraries such as the basis which define optional modules.
@@ -73,7 +73,7 @@ Operating systems such as Genode, have had success by defining an OS API
 Implementing that API on Posix platforms, even though the eventual target platform is very different.
 This allows developers of applications to target an API, run it on POSIX, or a subset of POSIX.
 
-Such emerging standards are cought in a catch-22, this attempts to allow such emerging standards
+Such emerging standards are caught in a catch-22, this attempts to allow such emerging standards
 a route to success where upon defining an API compiler vendors can choose to implement it
 and application vendors can query for availability.
 
