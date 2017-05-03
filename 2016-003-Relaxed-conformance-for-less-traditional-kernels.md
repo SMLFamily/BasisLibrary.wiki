@@ -16,7 +16,7 @@ Some basis structures which are Required are problematic to implement
 under kernels which provide no mechanisms for their implementation.<br/>
 
 This proposal is to create a new "conformance level", where signatures
-and structures which are required at one<br/>
+and structures which are required at one
 conformance level can be optional at another conformance level.
 ```sml
 signature TEXT_IO (* Optional(minimal) Required(full) *)
@@ -33,8 +33,8 @@ structure OS.Process :> OS_PROCESS
 signature COMMAND_LINE (* Optional(minimal) Required(full) *)
 structure CommandLine :> COMMAND_LINE
 ```
-Some kernels differ significantly from the kernels the basis currently targets<br/>
-seL4 in particular is the most active kernel of this sort at this time<br/>
+Some kernels differ significantly from the kernels the basis currently targets
+seL4 in particular is the most active kernel of this sort at this time
 although other kernels encounter the exact same issues.
 
 I'll describe a "conforming" implementation of the problematic structures
@@ -71,11 +71,11 @@ entry point so this is fine however the CommandLine structure remains unfilled b
 
 #### Discussion
 
-In lieu of any kernel provided file naming or filesystem (which may be provided by user mode programs)<br/>
-Those functions which accept a file name as a string, and perform some filesystem operation<br/>
+In lieu of any kernel provided file naming or filesystem (which may be provided by user mode programs)
+Those functions which accept a file name as a string, and perform some filesystem operation
 are unimplementable and thus always raise an exception.
 
-This is neither pretty nor helpful for portability, It merely allows one to conform to the standard<br/>
+This is neither pretty nor helpful for portability, It merely allows one to conform to the standard
 where the module is Required.
 
 
@@ -86,7 +86,7 @@ only the minimal implementation required for conformance
 
 #### Rationale
 
-It would be nice to have a conforming implementation on these kernels where raise wasn't abused.
+It would be nice to have a conforming implementation on these kernels where raise was not abused.
 
 
 ***
