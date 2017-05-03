@@ -1,11 +1,11 @@
 ## Proposal 2016-003
-### RFC conformance for less traditional kernels.
+### Relaxed conformance for less traditional kernels.
 
 **Author:** matt rice<br/>
 **Managing editor:** Some Editor<br/>
 **Last revised:** September 15, 2016<br/>
 **Status:** proposed<br/>
-**Discussion:** [issue #XX](https://github.com/SMLFamily/BasisLibrary/issues/XX)<br/>
+**Discussion:** [issue #20](https://github.com/SMLFamily/BasisLibrary/issues/20)<br/>
 
 ***
 
