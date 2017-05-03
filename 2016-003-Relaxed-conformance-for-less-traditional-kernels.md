@@ -11,83 +11,80 @@
 
 #### Synopsis
 
-
 Some basis structures which are Required are problematic to implement
 under kernels which provide no mechanisms for their implementation.<br/>
 
+An example of such a system would be if the kernel provides no filesystem
+instead relying on [Transparent Persistence](https://en.wikipedia.org/wiki/Persistence_(computer_science)#Orthogonal_or_transparent_persistence)<br/>
+Or an implementation of the basis which seeks to run programs within a sandbox.
+
+The only possible implementation of a function depending upon filesystem interaction,
+would be one which always raises an exception when called at runtime.
+But such methods are currently Required for basis conformance.<br/>
+
 This proposal is to create a new "conformance level", where signatures
-and structures which are required at one
-conformance level can be optional at another conformance level.
-```sml
-signature TEXT_IO (* Optional(minimal) Required(full) *)
-structure TextIO :> TEXT_IO
-signature BIN_IO  (* Optional(minimal) Required(full) *)
-structure BinIO :> BIN_IO
-
-signature OS_FILE_SYS (* Optional(minimal) Required(full) *)
-structure OS.FileSys :> OS_FILE_SYS
-
-signature OS_PROCESS (* ?? *)
-structure OS.Process :> OS_PROCESS
-
-signature COMMAND_LINE (* Optional(minimal) Required(full) *)
-structure CommandLine :> COMMAND_LINE
-```
-Some kernels differ significantly from the kernels the basis currently targets
-seL4 in particular is the most active kernel of this sort at this time
-although other kernels encounter the exact same issues.
-
-I'll describe a "conforming" implementation of the problematic structures
-and their functions.
+and structures which are required at one, conformance level can be optional at another conformance level.
 
 #### Description
 
+A conformance level should specify its name, and a list of signatures/structured
+and their required/optional status relative to the standard basis, and its reason for being.
+
+Conformance level minimal:
 ```sml
+(* A Minimal implementation of the basis library for systems with minimal host facilities,
+   lacking filesystems, and not conforming to the main(argc, argv)
+ *)
+(* Optional Signatures and structures, due to filesystem requirements. *)
+signature TEXT_IO 
+structure TextIO :> TEXT_IO
+signature BIN_IO  
+structure BinIO :> BIN_IO
 
-* The TEXT_IO and BIN_IO signatures:
-* `openIn file'<br/>
-* `openOut file'<br/>
-* `openAppend file'<br/>
-Always raises Io.
+signature OS_FILE_SYS
+structure OS.FileSys :> OS_FILE_SYS
 
-Should basis provide signature and structure for open OS.IO.iodesc?
+(* Optional signature and structures, due to reliance on main(argc, argv) *)
+signature COMMAND_LINE
+structure CommandLine :> COMMAND_LINE
 
-* OS_FILESYS signatures
-Always raises SysErr.
+(* Optional Problematic signatures, The OS_PROCESS signature can only be partially implemented. *)
+signature OS_PROCESS
+structure OS.Process :> OS_PROCESS
 
-* OS_PROCESS
-* `system cmd'<br/>
-Always raise SysErr.  This function is especially problematic because it is only the system function
-which is problematic to implement.  The rest of the structure is useful and should be required.
-
-Should basis provide a signature which is a subtype of the current OS_PROCESS which does not contain
-the system function?
-
-* COMMAND_LINE
-The main entry point is described as main(void) rather than
-the more traditional main(argc, argv), neither the language nor the basis defines an
-entry point so this is fine however the CommandLine structure remains unfilled by main(void).
+(* Required, the system function is dropped from OS_PROCESS. *)
+signature OS_PROCESS_MINIMAL = sig
+  type status
+  val success : status
+  val failure : status
+  val isSuccess : status -> bool
+  val atExit : (unit -> unit) -> unit
+  val exit : status -> 'a
+  val terminate : status -> 'a
+  val getEnv : string -> string option
+  val sleep : Time.time -> unit
+end
+structure OS.ProcessMinimal :> OS_PROCESS_MINIMAL
 ```
-
 #### Discussion
 
-In lieu of any kernel provided file naming or filesystem (which may be provided by user mode programs)
-Those functions which accept a file name as a string, and perform some filesystem operation
-are unimplementable and thus always raise an exception.
+The small number of changes above to the basis library itself that are required to port to less traditional
+host environments, make SML an attractive language for these environments.<br/>
 
-This is neither pretty nor helpful for portability, It merely allows one to conform to the standard
-where the module is Required.
-
+As such I think it is worth considering if the Basis library should encourage such behavior,
+By defining the means by which we can declare subsets of the complete basis library such as the above.
 
 #### Impact
 
 This should not affect existing implementations of the basis, as it only concerns
-only the minimal implementation required for conformance
+only the minimal implementation required for conformance<br/>
+
+the situation for dealing with OS_PROCESS_MINIMAL is somewhat unsatisfactory, 
+Perhaps it could be considered adding the signature standard basis implementation.<br/>
 
 #### Rationale
 
-It would be nice to have a conforming implementation on these kernels where raise was not abused.
-
+It would be nice to have a conforming implementation on non-traditional system where functions which are unimplementable do not have to provide stubs which merely raise exceptions.
 
 ***
 
