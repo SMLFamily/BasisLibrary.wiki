@@ -31,5 +31,7 @@ suites, and the github issue tracker to organize the individual proposals.
 * **[[2016-001 Add popCount to WORD signature]]** <br/>
   [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2016/001) <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/13)
+* **[[2017-001 Millisecond sleep]]** <br/>
+  [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/22)
 
 ## Approved proposals
