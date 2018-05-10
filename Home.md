@@ -39,7 +39,7 @@ suites, and the github issue tracker to organize the individual proposals.
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/20)
 * **[[2017-001 Millisecond sleep]]** <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/22)
-* **[[2018-001 Addition of monomorphic buffers]]**
+* **[[2018-001 Addition of monomorphic buffers]]** <br/>
   [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2018/001) <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/24)
 
