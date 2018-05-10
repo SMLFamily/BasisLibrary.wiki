@@ -1,4 +1,5 @@
 # The Standard ML Basis Library Wiki
+
 The purpose of this wiki is to provide a home for presenting, revising, and archiving proposals
 for improvements to the [SML Basis Library Specification](http://sml-family.org/Basis/).
 In addition to this wiki, we use the git repository to hold sample implementations and test
@@ -15,6 +16,7 @@ suites, and the github issue tracker to organize the individual proposals.
   [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2015/003) <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/3)
 * **[[2015-004 Addition of Buffer module]]** <br/>
+  [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2015/004) <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/4)
 * **[[2015-005 Addition of Fn module]]** <br/>
   [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2015/005) <br/>
@@ -37,5 +39,8 @@ suites, and the github issue tracker to organize the individual proposals.
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/20)
 * **[[2017-001 Millisecond sleep]]** <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/22)
+* **[[2018-001 Addition of monomorphic buffers]]**
+  [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2018/001) <br/>
+  [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/24)
 
 ## Approved proposals
