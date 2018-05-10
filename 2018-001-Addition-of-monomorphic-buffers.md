@@ -1,5 +1,5 @@
 ## Proposal 2015-004
-### Addition of `Buffer` module
+### Addition of `MONO_BUFFER` signature
 
 **Author:** John Reppy<br/>
 **Last revised:** May 10, 2018<br/>
@@ -13,39 +13,8 @@ generalizes the interface to any element type that has monomorphic vectors,
 arrays, and slices.
 
 #### Synopsis
-```sml
-signature MONO_BUFFER =
-  sig
-
-    type buf
-
-    type elem
-    type vector
-    type slice
-    type array
-    type array_slice
-
-    val maxLen : int
-
-    val new : int -> buf
-
-    val contents : buf -> vector
-
-    val length : buf -> int
-
-    val clear : buf -> unit
-
-    val reset : buf -> unit
-
-    val reserve : buf * int -> unit
-
-    val add1 : buf * elem -> unit
-    val addVec : buf * vector -> unit
-    val addSlice : buf * slice -> unit
-    val addArr : buf * array -> unit
-    val addArrSlice : buf * array_slice -> unit
-
-  end
+````sml
+signature MONO_BUFFER
 
 structure Word8Buffer : MONO_BUFFER
                           where type elem = Word8.word
@@ -59,6 +28,38 @@ structure CharBuffer : MONO_BUFFER
                             and type slice = CharVectorSlice.slice
                             and type array = CharArray.array
                             and type array_slice = CharArraySlice.slice
+````
+
+#### Interface
+
+```sml
+type buf
+
+type elem
+type vector
+type slice
+type array
+type array_slice
+
+val maxLen : int
+
+val new : int -> buf
+
+val contents : buf -> vector
+
+val length : buf -> int
+
+val clear : buf -> unit
+
+val reset : buf -> unit
+
+val reserve : buf * int -> unit
+
+val add1 : buf * elem -> unit
+val addVec : buf * vector -> unit
+val addSlice : buf * slice -> unit
+val addArr : buf * array -> unit
+val addArrSlice : buf * array_slice -> unit
 ```
 
 #### Description
