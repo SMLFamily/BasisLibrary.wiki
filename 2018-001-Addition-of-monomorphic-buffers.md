@@ -2,7 +2,7 @@
 ### Addition of `MONO_BUFFER` signature
 
 **Author:** John Reppy<br/>
-**Last revised:** May 10, 2018<br/>
+**Last revised:** May 17, 2018<br/>
 **Status:** proposed<br/>
 **Discussion:** [issue #24](https://github.com/SMLFamily/BasisLibrary/issues/24)
 
@@ -126,7 +126,7 @@ val addArrSlice : buf * array_slice -> unit
 
 * `sub (buf, i)`
 
-    returns the buffer element at position `i`.  If `i < 0` or `length but <= i`, then the `Subscript`
+    returns the buffer element at position `i`.  If `i < 0` or `length buf <= i`, then the `Subscript`
     exception is raised.
 
 * `clear buf`
