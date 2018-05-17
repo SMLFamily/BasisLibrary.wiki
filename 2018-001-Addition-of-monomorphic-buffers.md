@@ -47,7 +47,7 @@ val new : int -> buf
 
 val contents : buf -> vector
 
-val copy : {src : but, dst : array, di : int} -> unit
+val copy : {src : buf, dst : array, di : int} -> unit
 
 val length : buf -> int
 
