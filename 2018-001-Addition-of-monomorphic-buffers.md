@@ -47,7 +47,11 @@ val new : int -> buf
 
 val contents : buf -> vector
 
+val copy : {src : but, dst : array, di : int} -> unit
+
 val length : buf -> int
+
+val sub : but * int -> elem
 
 val clear : buf -> unit
 
@@ -110,9 +114,20 @@ val addArrSlice : buf * array_slice -> unit
 
     returns the current contents of `buf` as a vector value.
 
+* `copy {src, dst, di}`
+
+    copies the contents of the buffer into the array `dst` with the buffer element at position `i`
+    being copied to the position `(di + i)` in `dst`.  If the contents of the buffer overflows the
+    array, then the `Subscript` exception is raised.
+
 * `length buf`
 
     returns the length of the contents of `buf`.
+
+* `sub (buf, i)`
+
+    returns the buffer element at position `i`.  If `i < 0` or `length but <= i`, then the `Subscript`
+    exception is raised.
 
 * `clear buf`
 
@@ -188,7 +203,9 @@ have been found to be useful in other programming languages, for instance
 
 ### History
 
-* [2017-04-10] Revised proposal.
+* [2018-05-17] Added `copy` and `sub` functions.
+
+* [2018-05-10] Revised proposal.
 
 * [2015-08-11] Original string-buffer proposal by Ken Friis Larsen
     ([[2015-004 Addition of Buffer module]]).
