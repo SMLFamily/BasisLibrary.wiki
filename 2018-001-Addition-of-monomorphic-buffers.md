@@ -118,7 +118,7 @@ val addArrSlice : buf * array_slice -> unit
 
     copies the contents of the buffer into the array `dst` with the buffer element at position `i`
     being copied to the position `(di + i)` in `dst`.  If the contents of the buffer overflows the
-    array, then the `Subscript` exception is raised.
+    array, then the `Subscript` exception is raised and `dst` is **not** modified.
 
 * `length buf`
 
