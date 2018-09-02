@@ -42,5 +42,8 @@ suites, and the github issue tracker to organize the individual proposals.
 * **[[2018-001 Addition of monomorphic buffers]]** <br/>
   [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2018/001) <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/24)
+* **[[2018-002 Additional slice operations]]** <br/>
+  [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2018/002) <br/>
+  [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/25)
 
 ## Approved proposals
