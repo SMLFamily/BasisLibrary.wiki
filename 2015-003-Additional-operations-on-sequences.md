@@ -45,7 +45,7 @@ include
     end
   ```
 
-* structures that match the old signature, but do not inlcude an implementation of the new
+* structures that match the old signature, but do not include an implementation of the new
   operations.
 
 #### Rationale
