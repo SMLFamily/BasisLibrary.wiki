@@ -91,13 +91,13 @@ fun triml n s = if (n < length s)
       then subslice(s, n, NONE)
       else subslice(s, length s, NONE)
 
-fun trimr n slice = if (n < length s)
+fun trimr n s = if (n < length s)
       then subslice(s, 0, SOME(length s - n))
       else subslice(s, 0, SOME 0)
 
 fun splitAt (s, i) = (subslice(s, 0, SOME i), subslice(s, i, NONE))
 
-fun getVec (slice, n) = if (n < length slice)
+fun getVec (s, n) = if (n < length s)
       then let
         val (s1, s2) = splitAt (s, n)
         in
