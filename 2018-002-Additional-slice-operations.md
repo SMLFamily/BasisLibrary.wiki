@@ -36,7 +36,7 @@ signature VECTOR_SLICE =
     val triml : int -> 'a slice -> 'a slice
     val trimr : int -> 'a slice -> 'a slice
     val splitAt : 'a slice * int -> 'a slice * 'a slice
-    val getVec : 'a slice * int -> (vector * 'a slice) option
+    val getVec : 'a slice * int -> ('a vector * 'a slice) option
   end
 
 signature ARRAY_SLICE =
@@ -45,7 +45,7 @@ signature ARRAY_SLICE =
     val triml : int -> 'a slice -> 'a slice
     val trimr : int -> 'a slice -> 'a slice
     val splitAt : 'a slice * int -> 'a slice * 'a slice
-    val getVec : 'a slice * int -> (vector * 'a slice) option
+    val getVec : 'a slice * int -> ('a vector * 'a slice) option
   end
 ```
 
