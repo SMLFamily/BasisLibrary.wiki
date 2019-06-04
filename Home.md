@@ -45,5 +45,7 @@ suites, and the github issue tracker to organize the individual proposals.
 * **[[2018-002 Additional slice operations]]** <br/>
   [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2018/002) <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/25)
+* **[[2019-001 Correction to PRIM_IO]]** <br/>
+  [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/26)
 
 ## Approved proposals
