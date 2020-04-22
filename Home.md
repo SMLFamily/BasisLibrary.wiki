@@ -47,7 +47,7 @@ suites, and the github issue tracker to organize the individual proposals.
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/25)
 * **[[2019-001 Correction to PRIM_IO]]** <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/26)
-* **[[2020-001 Addition of the Universal module]]** <br/>
+* **[[2020-001 Addition of Universal module]]** <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/27)
 
 ## Approved proposals
