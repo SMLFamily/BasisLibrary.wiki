@@ -8,7 +8,7 @@
 
 ***
 
-This propsal recommends adding the
+This proposal recommends adding the
 [`Universal`](https://www.polyml.org/documentation/Reference/Universal.html)
 structure provided by [*Poly/ML*](https://www.polyml.org) to the *SML Basis
 Library*.  The one significant change is to include the definition
