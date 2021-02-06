@@ -23,9 +23,7 @@ structure Posix.TTY : POSIX_TTY
 #### Interface
 
 ````sml
-...
 val getWindowSz : file_desc -> { nLines : int, nCols : int } option
-...
 ````
 
 #### Description
