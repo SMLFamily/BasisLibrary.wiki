@@ -49,5 +49,7 @@ suites, and the github issue tracker to organize the individual proposals.
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/26)
 * **[[2020-001 Addition of Universal module]]** <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/27)
+* **[[2021-001 Add getWindowSz function to Posix.TTY structure]]**<br/>
+  [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/30)
 
 ## Approved proposals
