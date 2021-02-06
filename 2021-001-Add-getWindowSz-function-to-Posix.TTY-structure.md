@@ -20,13 +20,6 @@ signature POSIX_TTY
 structure Posix.TTY : POSIX_TTY
 ````
 
-#### Synopsis
-
-````sml
-signature UNIVERSAL
-structure Universal : UNIVERSAL
-````
-
 #### Interface
 
 ````sml
