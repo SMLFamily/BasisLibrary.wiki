@@ -39,30 +39,30 @@ The UNIX interface (introduced in Berkeley Unix) can be used as
 follows:
 
 ```` C
-struct ttysize {
-    unsigned short  ts_lines;
-    unsigned short  ts_cols;
-    unsigned short  ts_xxx;
-    unsigned short  ts_yyy;
+struct winsize {
+    unsigned short  ws_row;
+    unsigned short  ws_col;
+    unsigned short  ws_xpixel;
+    unsigned short  ws_ypixel;
 };
 
 int getWindowSz (int fd, int *nLines, int *nCols)
 {
-    struct ttysize wsz;
+    struct winsize wsz;
 
     int sts = ioctl (fd, TIOCGWINSZ, &wsz);
 
     if (sts == 0) {
-	*nLines = wsz.ts_lines;
-	*nCols = wsz.ts_cols;
+	*nLines = wsz.ws_row;
+	*nCols = wsz.ws_col;
     }
 
     return sts;
 }
 ````
 
-The additional fields `ts_xxx` and `ts_yyy` may hold the window dimension in
-pixels on some systems, but that feature is less standard and we ignore those
+The additional fields `ws_xpixel` and `ws_ypixel` may hold the window dimension in
+pixels on some systems, but that feature is not always supported and we ignore those
 fields.
 
 For the **SML** API, this proposal returns `NONE` whenever the query fails,
