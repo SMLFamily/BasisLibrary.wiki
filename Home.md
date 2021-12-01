@@ -1,7 +1,7 @@
 # The Standard ML Basis Library Wiki
 
 The purpose of this wiki is to provide a home for presenting, revising, and archiving proposals
-for improvements to the [SML Basis Library Specification](http://sml-family.org/Basis/).
+for improvements to the [SML Basis Library Specification](http://smlfamily.org/Basis/).
 In addition to this wiki, we use the git repository to hold sample implementations and test
 suites, and the github issue tracker to organize the individual proposals.
 
