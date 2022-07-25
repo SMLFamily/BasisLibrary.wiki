@@ -51,5 +51,7 @@ suites, and the github issue tracker to organize the individual proposals.
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/27)
 * **[[2021-001 Add getWindowSz function to Posix.TTY structure]]**<br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/30)
+* **[[2022-001 Add value tau to MATH signature]]**<br/>
+  [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/34)
 
 ## Approved proposals
