@@ -21,6 +21,10 @@ We put each module on its own page, but the collection of pages is meant to be c
 * [[ structure Array : ARRAY | 2015-003g Array]]
 * [[ signature MONO_ARRAY | 2015-003h MONO_ARRAY]]
 * [[ signature TEXT | 2015-003i TEXT]]
+* [[ structure VectorSlice | 2015-003j VectorSlice.md]]
+* [[ signature MONO_VECTOR_SLICE | 2015-003k MONO_VECTOR_SLICE.md]]
+* [[ structure ArraySlice | 2015-003l ArraySlice.md]]
+* [[ signature MONO_ARRAY_SLICE.md | 2015-003m MONO_ARRAY_SLICE.md.md]]
 
 #### Impact
 
@@ -55,6 +59,7 @@ the Basis Library.  Each module has a more detailed discussion of the rationale.
 
 ### History
 
+* [2023-07-09] Added vector/array slice modules to proposal.
 * [2015-10-27] Added `find` and `findi` to the `ListPair` extensions (as suggested by
   [Andreas Rossberg](https://github.com/rossberg)).
 * [2015-10-24] Added `mapUnzip` and `mapUnzipi` to the `ListPair` extensions.
