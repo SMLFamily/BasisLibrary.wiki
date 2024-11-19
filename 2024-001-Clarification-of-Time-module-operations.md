@@ -56,8 +56,8 @@ There is a question of what `tick` should return and if it should be a function 
 just a `Time.time` value.  Some possible choices are
 
 - Have `tick` be a `Time.time` value that is the smallest time value representable
-  as a `Time.time` value.  This value is unrelated to the underlying operating systems
-  of smallest time quanta.
+  as a `Time.time` value.  This value is unrelated to the underlying operating-systems
+  smallest time quanta.
 
 - Have `tick` be a `Time.time` value that is the host system's smallest time quanta.
   The assumption is that the value is representable as a `Time.time` value.  One concern
