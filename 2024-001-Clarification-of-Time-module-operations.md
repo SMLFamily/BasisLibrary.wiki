@@ -42,17 +42,17 @@ and related operations should be rewritten as follows:
 > the value is too large to be represented as a `Time.time` value, then the exception
 > [`Time`](https://smlfamily.github.io/Basis/time.html#SIG:TIME.Time:EXN:SPEC) is raised.
 
-In addition, we add the `tick` function function (see the discussion for alternatives)
+In addition, we add the `tick` value (see the discussion for alternatives)
 with the following description:
 
-* `tick ()` <br/>
-returns a time value that is the smallest representable time quanta.  Specifying a
+* `tick` <br/>
+the smallest representable time quanta.  Specifying a
 value smaller than this using `fromNanoseconds` (or similar function) will result in
 `zeroTime`.
 
 #### Discussion
 
-There is a question of what `tick` should return and if it should be a function or
+There is a question of what `tick` should represent and if it should be a function or
 just a `Time.time` value.  Some possible choices are
 
 - Have `tick` be a `Time.time` value that is the smallest time value representable
