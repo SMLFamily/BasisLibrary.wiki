@@ -28,7 +28,7 @@ adds a function for determining the precision supported by time values.
 #### Synopsis
 
 ```sml
-val tick : unit -> time
+val tick : time
 ```
 
 #### Description
