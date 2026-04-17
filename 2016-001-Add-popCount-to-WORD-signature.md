@@ -39,3 +39,10 @@ There are two reasons for making it part of the Basis Library:
 
   2. some architectures support the operation in hardware, which can be even faster than the
      the straight-line code.
+
+### History
+
+* [2026-04-17] Revised proposal that adds additional operations and changes the name
+  of `popCount` to `countOnes` ([[2026-001 Additional Bitops for the WORD Signature]]).
+
+* [2016-05-09] Original proposal
