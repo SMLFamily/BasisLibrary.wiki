@@ -55,7 +55,7 @@ suites, and the github issue tracker to organize the individual proposals.
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/34)
 * **[[2024-001 Clarification of Time module operations]]**<br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/35)
-* **[[2026-001 Additional Bitops for the WORD Signature]]**<br/>
+* **[[2026-001 Additional Bitops for WORD Signature]]**<br/>
   [ [Sample code repository] ](https://github.com/SMLFamily/BasisLibrary/tree/master/Code/2026/001) <br/>
   [ [Discussion] ](https://github.com/SMLFamily/BasisLibrary/issues/13)
 
