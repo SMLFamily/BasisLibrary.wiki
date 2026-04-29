@@ -27,14 +27,14 @@ renames the function for consistency)
 val rotateL : word * Word.word -> word
 val rotateR : word * Word.word -> word
 
-val cntZeros : word -> int
-val cntOnes : word -> int
+val countZeros : word -> int
+val countOnes : word -> int
 
-val cntLeadingZeros : word -> int
-val cntLeadingOnes : word -> int
+val countLeadingZeros : word -> int
+val countLeadingOnes : word -> int
 
-val cntTrailingZeros : word -> int
-val cntTrailingOnes : word -> int
+val countTrailingZeros : word -> int
+val countTrailingOnes : word -> int
 
 val isPowerOf2 : word -> bool
 val ceilLog2 : word -> Word.word
@@ -52,35 +52,35 @@ MLton provides this function with the name `rol`.
 rotates the word `w` right by `n` bit positions.
 MLton provides this function with the name `ror`.
 
-* `cntZeros w`
+* `countZeros w`
 <br/>
 returns the number of `0` bits in the word `w`.
 
-* `cntOnes w`
+* `countOnes w`
 <br/>
 returns the number of `1` bits in the word `w`.  This function is also known
 as the *population count* operation and is supported by most hardware.
 The [[2016-001 Add popCount to WORD signature|previous proposal]] called this
 operation `popCount`.
 
-* `cntLeadingZeros w`
+* `countLeadingZeros w`
 <br/>
 returns the number of leading `0` bits in the word `w`.  If `w` is `0w0`, then
 this function returns the word size.  This function is supported for non-zero
 inputs by most hardware.
 
-* `cntLeadingOnes w`
+* `countLeadingOnes w`
 <br/>
 returns the number of leading `1` bits in the word `w`.  If `w` is all ones,
 then this function returns the word size.
 
-* `cntTrailingZeros w`
+* `countTrailingZeros w`
 <br/>
 returns the number of trailing `0` bits in the word `w`.  If `w` is `0w0`, then
 this function returns the word size.  This function is supported for non-zero
 inputs by most hardware.
 
-* `cntTrailingOnes w`
+* `countTrailingOnes w`
 <br/>
 returns the number of leading `1` bits in the word `w`.  If `w` is all ones,
 then this function returns the word size.
@@ -102,15 +102,17 @@ hardware support for these operations.
 The names for these operations are chosen based on several criteria:
 
 * Since these operations are likely to be used infrequently, the names should be
-  descriptive (*e.g.*, `cntTrailingZeros` vs. `ctz`).
+  descriptive (*e.g.*, `countTrailingZeros` vs. `ctz`).
 
 * Names were chosen to be consistent with examples from other languages (we
   surveyed OCaml, Haskell, Java, C++, Rust, and Swift).
 
 * Names were chosen to be consistent across the various operations, which is why
-  the `popCount` name is changed to `cntOnes`.
+  the `popCount` name is changed to `countOnes`.
 
 ### History
+
+* [2026-04-29] Modified the naming of additional operations
 
 * [2026-04-17] Revised proposal with additional operations
 
