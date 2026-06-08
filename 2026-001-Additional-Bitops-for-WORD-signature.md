@@ -81,7 +81,7 @@ then this function returns the word size.
 returns true if `w` has a single bit set (*i.e.*, it is a power of two).
 
 * `ceilLog2 w`<br/>
-returns `⎡log2 w⎤`; *i.e.*, the smallest k such that 2^k^ >= w.
+returns $\lceil \log_2 w \rceil$; *i.e.*, the smallest $k$ such that $2^k \geq w$.
 
 #### Rationale
 
