@@ -42,55 +42,45 @@ val ceilLog2 : word -> Word.word
 
 #### Description
 
-* `rotateL (w, n)`
-<br/>
+* `rotateL (w, n)`<br/>
 rotates the word `w` left by `n` bit positions.
 MLton provides this function with the name `rol`.
 
-* `rotateR (w, n)`
-<br/>
+* `rotateR (w, n)`<br/>
 rotates the word `w` right by `n` bit positions.
 MLton provides this function with the name `ror`.
 
-* `countZeros w`
-<br/>
+* `countZeros w`<br/>
 returns the number of `0` bits in the word `w`.
 
-* `countOnes w`
-<br/>
+* `countOnes w`<br/>
 returns the number of `1` bits in the word `w`.  This function is also known
 as the *population count* operation and is supported by most hardware.
 The [[2016-001 Add popCount to WORD signature|previous proposal]] called this
 operation `popCount`.
 
-* `countLeadingZeros w`
-<br/>
+* `countLeadingZeros w`<br/>
 returns the number of leading `0` bits in the word `w`.  If `w` is `0w0`, then
 this function returns the word size.  This function is supported for non-zero
 inputs by most hardware.
 
-* `countLeadingOnes w`
-<br/>
+* `countLeadingOnes w`<br/>
 returns the number of leading `1` bits in the word `w`.  If `w` is all ones,
 then this function returns the word size.
 
-* `countTrailingZeros w`
-<br/>
+* `countTrailingZeros w`<br/>
 returns the number of trailing `0` bits in the word `w`.  If `w` is `0w0`, then
 this function returns the word size.  This function is supported for non-zero
 inputs by most hardware.
 
-* `countTrailingOnes w`
-<br/>
+* `countTrailingOnes w`<br/>
 returns the number of leading `1` bits in the word `w`.  If `w` is all ones,
 then this function returns the word size.
 
-* `isPowerOf2 w`
-<br/>
+* `isPowerOf2 w`<br/>
 returns true if `w` has a single bit set (*i.e.*, it is a power of two).
 
-* `ceilLog2 w`
-<br/>
+* `ceilLog2 w`<br/>
 returns `⎡log2 w⎤`; *i.e.*, the smallest k such that 2^k^ >= w.
 
 #### Rationale
@@ -111,6 +101,8 @@ The names for these operations are chosen based on several criteria:
   the `popCount` name is changed to `countOnes`.
 
 ### History
+
+* [2026-06-07] Fixed a minor formatting issue
 
 * [2026-04-29] Modified the naming of additional operations
 
